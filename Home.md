@@ -23,7 +23,8 @@
 * [dubbo]
 * [akka]
 * [kafka]
-* [storm]
+* [zookeeper]
+* [storm](https://github.com/spirit-fire/wiki/wiki/storm)
 * [jstorm]
 
 ## 存储/缓存
