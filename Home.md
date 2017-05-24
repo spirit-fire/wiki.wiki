@@ -23,8 +23,14 @@
 * [dubbo]
 * [akka]
 * [kafka]
-* [zookeeper]
+* [zookeeper](https://github.com/spirit-fire/wiki/wiki/storm#1zookeeper安装)
+    > [zookeeper简介]
+
+    > [zookeeper示例]
 * [storm](https://github.com/spirit-fire/wiki/wiki/storm)
+    > [storm简介]
+
+    > [storm示例]
 * [jstorm]
 
 ## 存储/缓存
@@ -36,7 +42,10 @@
 * [hbase]
 
 ## 消息队列
-* [zeromq]
+* [zeromq](https://github.com/spirit-fire/wiki/wiki/storm#2zeromq安装)
+    > [zeromq简介]
+
+    > [zeromq示例]
 * [rocketmq]
 * [mcq]
 * [rabbitmq]
