@@ -49,3 +49,6 @@
 * [rocketmq]
 * [mcq]
 * [rabbitmq]
+
+## 其他
+* [qrcode zbar](https://github.com/spirit-fire/wiki/wiki/qrcode_zbar)
