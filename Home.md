@@ -8,3 +8,34 @@
 
 ## 项目
 * [demo](https://github.com/spirit-fire/demo)
+* [jersey]
+* [springMVC]
+
+## 框架
+* [spirit-api-common]
+* [spirit-api-engine]
+* [spirit-api-web]
+
+## 设计模式
+* [工厂模式]
+
+## 组件
+* [dubbo]
+* [akka]
+* [kafka]
+* [storm]
+* [jstorm]
+
+## 存储/缓存
+* [redis]
+* [pika]
+* [mc]
+* [mysql]
+* [mongodb]
+* [hbase]
+
+## 消息队列
+* [zeromq]
+* [rocketmq]
+* [mcq]
+* [rabbitmq]
